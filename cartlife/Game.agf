@@ -2215,7 +2215,7 @@
                 <Name>Button4</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu1_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2236,7 +2236,7 @@
                 <Name>menu1</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu3_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2257,7 +2257,7 @@
                 <Name>menu3</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu2_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2278,7 +2278,7 @@
                 <Name>menu2</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu4_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2299,7 +2299,7 @@
                 <Name>menu4</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu5_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2320,7 +2320,7 @@
                 <Name>menu5</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu6_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2341,7 +2341,7 @@
                 <Name>menu6</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu7_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2362,7 +2362,7 @@
                 <Name>menu7</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu9_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2383,7 +2383,7 @@
                 <Name>menu9</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu11_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2404,7 +2404,7 @@
                 <Name>menu11</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu13_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2425,7 +2425,7 @@
                 <Name>menu13</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu8_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2446,7 +2446,7 @@
                 <Name>menu8</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu10_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2467,7 +2467,7 @@
                 <Name>menu10</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu12_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -2488,7 +2488,7 @@
                 <Name>menu12</Name>
               </GUIButton>
               <GUIButton>
-                <OnClick>menu14_OnClick</OnClick>
+                <OnClick>PriceMenuEntry_OnClick</OnClick>
                 <ClickAction>RunScript</ClickAction>
                 <NewModeNumber>0</NewModeNumber>
                 <ClipImage>False</ClipImage>
@@ -16177,7 +16177,7 @@
                 <TextColor>7</TextColor>
                 <Font>4</Font>
                 <Text>newspaper[newspaper</Text>
-                <Height>22</Height>
+                <Height>28</Height>
                 <Locked>False</Locked>
                 <Width>114</Width>
                 <Left>160</Left>
@@ -21512,7 +21512,7 @@
             <Interactions>
               <Event Index="0">Permit_brennan_Look</Event>
               <Event Index="1" />
-              <Event Index="2" />
+              <Event Index="2">Permit_brennan_Talk</Event>
               <Event Index="3" />
               <Event Index="4" />
             </Interactions>
@@ -23240,7 +23240,7 @@
             <Interactions>
               <Event Index="0">A3Key2_Look</Event>
               <Event Index="1" />
-              <Event Index="2" />
+              <Event Index="2">A3Key2_Talk</Event>
               <Event Index="3" />
               <Event Index="4" />
             </Interactions>
@@ -33304,7 +33304,7 @@ stop
               </DialogOption>
               <DialogOption>
                 <ID>3</ID>
-                <Text xml:space="preserve">Sell Permit: Collins District ($50.00)</Text>
+                <Text xml:space="preserve">Offer Permit: Collins District</Text>
                 <Show>False</Show>
                 <Say>False</Say>
               </DialogOption>
@@ -34701,6 +34701,7 @@ stop
 return
 @1
 run-script 471
+stop
 @2
 run-script 183
 stop
@@ -36573,7 +36574,7 @@ return
 run-script 614
 stop
 @2
-run-script 615
+run-script 619
 stop]]></Script>
             <DialogOptions>
               <DialogOption>

@@ -52,6 +52,17 @@ import function priceisright();
 import function priceiswrong();
 import function nocups();
 import function nomeat();
+// Keep the agreed topping in the existing save data during preparation.
+#define EVERYTHING_DOG_KRAUT 499
+// Set to 1 once the topic list has been checked for unwanted names. boxadd()
+// clears it, so the per-frame check only runs after a topic is added.
+#define TOPIC_SCAN_DONE 498
+// Menu sync throttle state in GlobalScript repeatedly_execute (see the comment there).
+#define MENU_SYNC_SIGNATURE 497
+#define MENU_SYNC_FRAMES 495
+// NEW-004: dayspassed+1 of the last day Andrus's 5 a.m. papers were handled; negative if
+// none were delivered that day (0 = unset, as in saves made before this fix). See GlobalScript.
+#define PAPER_DELIVERY_DAY 494
 import function Toppins(this Character*);
 import function customerbreakaway();
 import function Permitcheck();
@@ -79,24 +90,13 @@ import function sellCocoa(this Character*);
 import function sellCrest(this Character*);
 import function sellRinse(this Character*);
 import function sellMilk(this Character*);
+import String FormatSaleCents(int cents);
 import function sellBagel_Plain(this Character*);
 import function sellGeorgetonian(this Character*);
 
 
-import function sellMenu14(this Character*);
-import function sellMenu13(this Character*);
-import function sellMenu12(this Character*);
-import function sellMenu11(this Character*);
-import function sellMenu10(this Character*);
-import function sellMenu9(this Character*);
-import function sellMenu8(this Character*);
-import function sellMenu7(this Character*);
-import function sellMenu6(this Character*);
-import function sellMenu5(this Character*);
-import function sellMenu4(this Character*);
 import function sellMenu3(this Character*);
 import function sellMenu2(this Character*);
-import function sellMenu1(this Character*);
 import function sellMenu0(this Character*);
 import function sellRandom(this Character*);
 import function Spin();
@@ -136,6 +136,8 @@ import function Glendabuy();
 import function vinnylove();
 
 import function bad_wakeup();
+import bool LauraHasSchoolToday();
+import bool IsSethWeekendPickupDue();
 import function StartSchoolTalk();
 
 import function folkify(int side);
@@ -154,6 +156,9 @@ import function ending_vinny_leaves();
 import function button_anim_killer();
 
 import int hunger[];
-import int que[10];
+#define CUSTOMER_QUEUE_CAPACITY 10
+import int que[CUSTOMER_QUEUE_CAPACITY];
+import bool queue_customer(Character *customer);
+import function clear_customer_queue();
 import int maxque;
 import int queposition;

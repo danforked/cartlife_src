@@ -22,6 +22,40 @@ This was originally written in AGS 3.2.1; It compiles and runs now in AGS 3.4.0,
 
 You will need to decompress the multi-part .rar file `acpsprset_DECOMPRESSME.*.rar` to get teh acpsprset, which is the sprites file.
 
+### macOS
+
+`build-macos.sh` builds a native `Cart Life.app` from this source, without the (Windows-only) AGS editor:
+
+```
+xcode-select --install     # if you don't have the command line tools
+brew install cmake unar
+./build-macos.sh
+open "build-macos/Cart Life.app"
+```
+
+The first run downloads and compiles the AGS engine and tools, which needs an internet connection. Later runs reuse them, so only the game is rebuilt. Use `./build-macos.sh --clean` to start over.
+
+- The app is built for the Mac's own architecture and needs macOS 11 or later. It doesn't depend on Homebrew.
+- It is only signed locally ("ad hoc"). On another Mac, Gatekeeper will block it unless you sign and notarize it with an Apple Developer ID.
+- It starts in a window. Press Alt+Enter (Option+Return) for full screen.
+- Everything goes in `build-macos/`. The build works on a copy of the project and doesn't modify `cartlife/`. Two files adapt the project to current AGS:
+    - `macos/upgrade_agf.py` updates the AGS 3.4.0 `Game.agf` the way a newer editor would when opening it.
+    - `macos/ags-object-imports.patch` fixes a bug in the AGS command-line tools.
+- The script expects the 3.4.0 project format. If you save the project in a newer AGS editor, `upgrade_agf.py` will stop with an error and needs updating.
+
+## Bug fixes
+
+This version fixes bugs that players reported on Steam, in the GameFAQs guide and on GitHub, plus others found while tracing them. Story content isn't changed.
+
+- **Cash register:** clicking the key quickly no longer completes the sale before you give change. Change no longer vanishes or gets miscounted when you remove bills or coins, or when a customer runs out of patience.
+- **Sales:** cream cheese, toasted, peanut butter and jelly, and lox bagels charge their full price and use up their ingredients. Vinny's second special bagel sells at its own price. Hot dogs use up buns.
+- **Crashes:** a customer ordering from a menu with four or more items no longer crashes the game.
+- **Saving:** manual saves get their own slots and no longer collide with autosaves.
+- **Story and characters:** people no longer vanish from other rooms, Melanie's phone alarms ring every school day, and several missing or doubled replies are repaired.
+- **Text:** lower lines of long customer dialogue are no longer clipped, and several misspelled names are corrected.
+
+Most of these fixes were adapted from two forks, [DeathScytheCoding/cartlife_fix](https://github.com/DeathScytheCoding/cartlife_fix) and [thinkdude/cartlife_src](https://github.com/thinkdude/cartlife_src). Their notes describe each bug in detail.
+
 ## Contributing
 
 There are quite a few bugs people have discovered in CartLife; you are invited to document these in detail, and/or do anything towards solving them.  Open an "issue" here on GitHub.  There are some things referenced in forums on Steam, etc., which may be a useful place to start: https://github.com/gondur/cartlife_src/issues/2
