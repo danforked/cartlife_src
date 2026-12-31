@@ -48,9 +48,12 @@ The first run downloads and compiles the AGS engine and tools, which needs an in
 This version fixes bugs that players reported on Steam, in the GameFAQs guide and on GitHub, plus others found while tracing them. Story content isn't changed.
 
 - **Cash register:** clicking the key quickly no longer completes the sale before you give change. Change no longer vanishes or gets miscounted when you remove bills or coins, or when a customer runs out of patience.
-- **Sales:** cream cheese, toasted, peanut butter and jelly, and lox bagels charge their full price and use up their ingredients. Vinny's second special bagel sells at its own price. Hot dogs use up buns.
+- **Sales:** cream cheese, toasted, peanut butter and jelly, and lox bagels charge their full price and use up their ingredients. Vinny's special bagels sell for 50 cents more than a plain bagel instead of $0 (the original never set a price for them, so the premium is this port's choice). Cappuccinos and mochas use up milk (and cocoa), and drinks leave the menu when an ingredient runs out. Hot dogs use up buns.
 - **Crashes:** a customer ordering from a menu with four or more items no longer crashes the game.
-- **Saving:** manual saves get their own slots and no longer collide with autosaves.
+- **Saving:** manual saves get their own slots and can't overwrite or delete an autosave. Each character's progress record survives quitting to the title screen.
+- **Softlocks:** Melanie can no longer lose the coffee stand purchase by closing the finish picker or get it without paying; baking an unrecognised dough gives "crud" instead of a black screen; "View Ending" no longer fades to black when there is no ending scene; two customers no longer walk away mid-sale.
+- **Money and time:** hot dogs that need cold storage are refused before you pay, a second order at Dompactor Raxby isn't charged twice, several prices and expense entries match what is charged, and going back to sleep or riding the bus across noon or midnight keeps the clock right.
+- **Shops:** closed shops stay locked between midnight and 1 AM, and door hours match closing times at the courthouse, the machine shop and the train depot.
 - **Story and characters:** people no longer vanish from other rooms, Melanie's phone alarms ring every school day, and several missing or doubled replies are repaired.
 - **Text:** lower lines of long customer dialogue are no longer clipped, and several misspelled names are corrected.
 
